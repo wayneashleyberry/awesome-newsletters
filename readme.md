@@ -8,6 +8,7 @@
 
 - [Changelog Weekly](https://changelog.com/weekly/)
 - [Cron Weekly](https://www.cronweekly.com/)
+- [Mautic](https://www.mautic.org) - Open-source email marketing automation platform for newsletters, segmentation, and campaign workflows.
 
 #### Programming Languages
 
